@@ -433,6 +433,9 @@
                     "CruiseMaxVals6"
                   ]
                 }
+              ],
+              "params": [
+                "AlphaLongitudinalEnabled"
               ]
             },
             {
